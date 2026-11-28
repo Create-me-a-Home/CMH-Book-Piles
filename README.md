@@ -24,6 +24,10 @@ The jar is written to `build/libs/`.
 python gen_textures.py <pack>/kubejs/assets/cmh/textures/item/enchanted_book
 ```
 
+## AI notice
+
+This project is developed with the help of AI coding assistants (Claude, Codex, Mistral). They help write and review the code, scripts, configuration and documentation, under Peyrlac's direction: Peyrlac decides what is made, tests it and validates every change before it is released. The design and the artistic direction are Peyrlac's. No image-generation AI is used: the book textures are made by `gen_textures.py` from colours sampled from existing textures.
+
 ## License
 
 GNU GPL v3, see [LICENSE](LICENSE), with additional terms in [NOTICE](NOTICE): forks must keep the credit and a link to the original, be marked as modified, and never be presented as someone else's work. Made by Peyrlac for the [Create Me a Home](https://modrinth.com/modpack/create-me-a-home) modpack.
