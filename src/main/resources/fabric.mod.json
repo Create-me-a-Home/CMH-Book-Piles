@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "cmh_book_piles",
+  "version": "${version}",
+  "name": "CMH Enchanted Book Piles",
+  "description": "Enchanted books placed with Supplementaries or stored in chiseled bookshelves show their enchantment, in the style of Even Better Enchants. Bookshelf contents reach the client through Easy Magic.",
+  "authors": [
+    "Peyrlac"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/modpack/create-me-a-home"
+  },
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.cmh.bookpiles.CmhBookPiles"
+    ]
+  },
+  "mixins": [
+    "cmh_book_piles.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-model-loading-api-v1": "*",
+    "minecraft": "1.20.1",
+    "supplementaries": "*",
+    "fabric-transitive-access-wideners-v1": "*"
+  },
+  "suggests": {
+    "easymagic": "*"
+  }
+}

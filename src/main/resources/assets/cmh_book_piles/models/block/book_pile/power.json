@@ -1,0 +1,7 @@
+{
+  "parent": "supplementaries:block/books/book_enchanted",
+  "textures": {
+    "0": "cmh_book_piles:block/book_pile/power",
+    "particle": "cmh_book_piles:block/book_pile/power"
+  }
+}
