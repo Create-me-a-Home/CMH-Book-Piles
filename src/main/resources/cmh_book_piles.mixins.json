@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "package": "dev.cmh.bookpiles.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "BookPileRendererMixin",
+    "VisualBookAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

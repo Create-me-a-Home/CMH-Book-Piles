@@ -1,0 +1,6 @@
+CMH Enchanted Book Piles - GNU GPL v3 with additional terms (see LICENSE and NOTICE in the source repository)
+
+Placed-book colours are sampled from the enchanted book textures of Even Better Enchants
+by Mythitorium (Apache License 2.0): https://modrinth.com/resourcepack/even-better-enchants
+The 3D book shape is Supplementaries' own model (supplementaries:block/books/book_enchanted),
+referenced as a parent model and not redistributed. The chiseled bookshelf overlays are original.

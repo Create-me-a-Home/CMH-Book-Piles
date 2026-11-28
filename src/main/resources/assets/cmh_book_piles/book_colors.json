@@ -1,0 +1,226 @@
+{
+ "aqua_affinity": [
+  "#58588c",
+  "#6b1616"
+ ],
+ "bane_of_arthropods": [
+  "#696562",
+  "#b90f0f"
+ ],
+ "betterarcheology/penetrating_strike": [
+  "#483e20",
+  "#908150"
+ ],
+ "betterarcheology/soaring_winds": [
+  "#1f3347",
+  "#4e6e8e"
+ ],
+ "betterarcheology/tunneling": [
+  "#47331f",
+  "#8e6e4e"
+ ],
+ "binding_curse": [
+  "#646464",
+  "#b7b7b7"
+ ],
+ "blast_protection": [
+  "#444444",
+  "#ff7500"
+ ],
+ "channeling": [
+  "#224b4f",
+  "#529399"
+ ],
+ "clutter/greed": [
+  "#4a4220",
+  "#928650"
+ ],
+ "clutter/necrosis": [
+  "#2d4820",
+  "#bb5c2f"
+ ],
+ "create/capacity": [
+  "#47331f",
+  "#76ccea"
+ ],
+ "create/potato_recovery": [
+  "#4c3d20",
+  "#967d50"
+ ],
+ "deeperdarker/catalysis": [
+  "#1f4548",
+  "#4e8b90"
+ ],
+ "deeperdarker/sculk_smite": [
+  "#20424a",
+  "#508692"
+ ],
+ "depth_strider": [
+  "#262645",
+  "#2d7c00"
+ ],
+ "efficiency": [
+  "#878787",
+  "#ffff2d"
+ ],
+ "farmersdelight/backstabbing": [
+  "#482020",
+  "#905050"
+ ],
+ "feather_falling": [
+  "#bababa",
+  "#ffffff"
+ ],
+ "fire_aspect": [
+  "#5a3741",
+  "#ffee00"
+ ],
+ "fire_protection": [
+  "#444444",
+  "#ffee00"
+ ],
+ "flame": [
+  "#4a2c09",
+  "#ff0000"
+ ],
+ "fortune": [
+  "#878686",
+  "#a18015"
+ ],
+ "frost_walker": [
+  "#88aefb",
+  "#b2d3ff"
+ ],
+ "impaling": [
+  "#224b4f",
+  "#529399"
+ ],
+ "infinity": [
+  "#482c09",
+  "#6145e9"
+ ],
+ "knockback": [
+  "#5a3642",
+  "#a87285"
+ ],
+ "looting": [
+  "#5a3841",
+  "#a18015"
+ ],
+ "loyalty": [
+  "#549b9f",
+  "#a5ffff"
+ ],
+ "luck_of_the_sea": [
+  "#7e5e1c",
+  "#771919"
+ ],
+ "lunge": [
+  "#4a3220",
+  "#408574"
+ ],
+ "lure": [
+  "#7e5e1d",
+  "#771919"
+ ],
+ "mending": [
+  "#e4a920",
+  "#ff7233"
+ ],
+ "multiple": [
+  "#452a08",
+  "#6e1717"
+ ],
+ "multishot": [
+  "#4a2d0a",
+  "#741818"
+ ],
+ "obscure_api/distance": [
+  "#1f4733",
+  "#3b7578"
+ ],
+ "obscure_api/fast_spin": [
+  "#223e4c",
+  "#98765c"
+ ],
+ "obscure_api/mirror": [
+  "#402048",
+  "#7f5ac4"
+ ],
+ "piercing": [
+  "#482c09",
+  "#ffff32"
+ ],
+ "power": [
+  "#462c08",
+  "#ffff2d"
+ ],
+ "projectile_protection": [
+  "#454545",
+  "#97712b"
+ ],
+ "protection": [
+  "#444444",
+  "#8a8a8a"
+ ],
+ "punch": [
+  "#4a2d0a",
+  "#ff2b40"
+ ],
+ "quick_charge": [
+  "#48270c",
+  "#771919"
+ ],
+ "respiration": [
+  "#56568a",
+  "#24c7ff"
+ ],
+ "riptide": [
+  "#549b9f",
+  "#7584b9"
+ ],
+ "sharpness": [
+  "#5a3841",
+  "#34ffe0"
+ ],
+ "silk_touch": [
+  "#9f9f9f",
+  "#007f00"
+ ],
+ "smite": [
+  "#683728",
+  "#ba9965"
+ ],
+ "soul_speed": [
+  "#442e24",
+  "#8a6656"
+ ],
+ "supplementaries/stasis": [
+  "#331f47",
+  "#6e4e8e"
+ ],
+ "sweeping": [
+  "#5a3742",
+  "#a87585"
+ ],
+ "swift_sneak": [
+  "#223444",
+  "#9328ff"
+ ],
+ "things/retribution": [
+  "#482023",
+  "#c55a03"
+ ],
+ "thorns": [
+  "#424242",
+  "#878787"
+ ],
+ "unbreaking": [
+  "#3e3e3e",
+  "#828282"
+ ],
+ "vanishing_curse": [
+  "#636363",
+  "#b6b6b6"
+ ]
+}
