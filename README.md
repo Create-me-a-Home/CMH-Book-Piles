@@ -26,7 +26,7 @@ python gen_textures.py <pack>/kubejs/assets/cmh/textures/item/enchanted_book
 
 ## AI notice
 
-This project is developed with the help of AI coding assistants (Claude, Codex, Mistral). They help write and review the code, scripts, configuration and documentation, under Peyrlac's direction: Peyrlac decides what is made, tests it and validates every change before it is released. The design and the artistic direction are Peyrlac's. No image-generation AI is used: the book textures are made by `gen_textures.py` from colours sampled from existing textures.
+AI assistants help with the automation of this project: build, release, test and maintenance scripts, and the checks run before each release. They work under Peyrlac's direction: Peyrlac decides what is made, tests it and validates every change before it is released. The design and the artistic direction are Peyrlac's. No image-generation AI is used: the book textures are made by `gen_textures.py` from colours sampled from existing textures.
 
 ## License
 
