@@ -34,7 +34,13 @@ python gen_textures.py <pack>/kubejs/assets/cmh/textures/item/enchanted_book
 
 ## AI notice
 
-AI assistants help with the automation of this project: build, release, test and maintenance scripts, and the checks run before each release. They work under Peyrlac's direction: Peyrlac decides what is made, tests it and validates every change before it is released. The design and the artistic direction are Peyrlac's. No image-generation AI is used: the book textures are made by `gen_textures.py` from colours sampled from existing textures.
+Across Create Me a Home, AI assistants were first used only for automation: the build, release and test scripts, and the checks run before each release. Their role has since grown to speed up development.
+
+This project is written with AI coding assistants, mainly Claude (Anthropic): the Java code, the build, release and test scripts, and the text of this README and of the Modrinth page.
+
+It stays human-curated: Peyrlac decides what is made and how it looks, tests every change in game and validates it before release. The design and the artistic direction are Peyrlac's.
+
+No image-generation AI is used: the book textures are painted by `gen_textures.py`, a script written with the assistant, from colours sampled from existing textures.
 
 ## License
 
