@@ -1,0 +1,7 @@
+{
+  "dependencies": [
+    {"name": "Fabric API", "project_id": "P7dR8mSH", "version_id": null, "dependency_type": "required"},
+    {"name": "Supplementaries", "project_id": "fFEIiSDQ", "version_id": null, "dependency_type": "required"},
+    {"name": "Easy Magic", "project_id": "9hx3AbJM", "version_id": null, "dependency_type": "optional"}
+  ]
+}
