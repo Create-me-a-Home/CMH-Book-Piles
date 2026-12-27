@@ -2,6 +2,21 @@
   "dependencies": [
     {"name": "Fabric API", "project_id": "P7dR8mSH", "version_id": null, "dependency_type": "required"},
     {"name": "Supplementaries", "project_id": "fFEIiSDQ", "version_id": null, "dependency_type": "required"},
-    {"name": "Easy Magic", "project_id": "9hx3AbJM", "version_id": null, "dependency_type": "optional"}
+    {"name": "Easy Magic", "project_id": "9hx3AbJM", "version_id": null, "dependency_type": "optional"},
+    {"name": "Alex's Caves Continued", "project_id": "cO2CvXug", "version_id": null, "dependency_type": "optional"},
+    {"name": "Aquamirae", "project_id": "k23mNPhZ", "version_id": null, "dependency_type": "optional"},
+    {"name": "Better Archeology", "project_id": "zCh7omyG", "version_id": null, "dependency_type": "optional"},
+    {"name": "Camerapture", "project_id": "9dzLWnmZ", "version_id": null, "dependency_type": "optional"},
+    {"name": "Clutter", "project_id": "KZAmykow", "version_id": null, "dependency_type": "optional"},
+    {"name": "Create Fabric", "project_id": "Xbc0uyRg", "version_id": null, "dependency_type": "optional"},
+    {"name": "Deeper and Darker", "project_id": "fnAffV0n", "version_id": null, "dependency_type": "optional"},
+    {"name": "Farmer's Delight Refabricated", "project_id": "7vxePowz", "version_id": null, "dependency_type": "optional"},
+    {"name": "Hexalia", "project_id": "bkz5C0dQ", "version_id": null, "dependency_type": "optional"},
+    {"name": "Lavender", "project_id": "D5h9NKNI", "version_id": null, "dependency_type": "optional"},
+    {"name": "Patchouli", "project_id": "nU0bVIaL", "version_id": null, "dependency_type": "optional"},
+    {"name": "Stellarity", "project_id": "bZgeDzN8", "version_id": null, "dependency_type": "optional"},
+    {"name": "The Aether", "project_id": "YhmgMVyu", "version_id": null, "dependency_type": "optional"},
+    {"name": "Things", "project_id": "VzAGdu9D", "version_id": null, "dependency_type": "optional"},
+    {"name": "Vanilla Backport", "project_id": "6xwxDTgf", "version_id": null, "dependency_type": "optional"}
   ]
 }
