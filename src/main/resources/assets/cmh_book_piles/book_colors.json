@@ -1,226 +1,490 @@
 {
- "aqua_affinity": [
-  "#58588c",
-  "#6b1616"
- ],
- "bane_of_arthropods": [
-  "#696562",
-  "#b90f0f"
- ],
- "betterarcheology/penetrating_strike": [
-  "#483e20",
-  "#908150"
- ],
- "betterarcheology/soaring_winds": [
-  "#1f3347",
-  "#4e6e8e"
- ],
- "betterarcheology/tunneling": [
-  "#47331f",
-  "#8e6e4e"
- ],
- "binding_curse": [
-  "#646464",
-  "#b7b7b7"
- ],
- "blast_protection": [
-  "#444444",
-  "#ff7500"
- ],
- "channeling": [
-  "#224b4f",
-  "#529399"
- ],
- "clutter/greed": [
-  "#4a4220",
-  "#928650"
- ],
- "clutter/necrosis": [
-  "#2d4820",
-  "#bb5c2f"
- ],
- "create/capacity": [
-  "#47331f",
-  "#76ccea"
- ],
- "create/potato_recovery": [
-  "#4c3d20",
-  "#967d50"
- ],
- "deeperdarker/catalysis": [
-  "#1f4548",
-  "#4e8b90"
- ],
- "deeperdarker/sculk_smite": [
-  "#20424a",
-  "#508692"
- ],
- "depth_strider": [
-  "#262645",
-  "#2d7c00"
- ],
- "efficiency": [
-  "#878787",
-  "#ffff2d"
- ],
- "farmersdelight/backstabbing": [
-  "#482020",
-  "#905050"
- ],
- "feather_falling": [
-  "#bababa",
-  "#ffffff"
- ],
- "fire_aspect": [
-  "#5a3741",
-  "#ffee00"
- ],
- "fire_protection": [
-  "#444444",
-  "#ffee00"
- ],
- "flame": [
-  "#4a2c09",
-  "#ff0000"
- ],
- "fortune": [
-  "#878686",
-  "#a18015"
- ],
- "frost_walker": [
-  "#88aefb",
-  "#b2d3ff"
- ],
- "impaling": [
-  "#224b4f",
-  "#529399"
- ],
- "infinity": [
-  "#482c09",
-  "#6145e9"
- ],
- "knockback": [
-  "#5a3642",
-  "#a87285"
- ],
- "looting": [
-  "#5a3841",
-  "#a18015"
- ],
- "loyalty": [
-  "#549b9f",
-  "#a5ffff"
- ],
- "luck_of_the_sea": [
-  "#7e5e1c",
-  "#771919"
- ],
- "lunge": [
-  "#4a3220",
-  "#408574"
- ],
- "lure": [
-  "#7e5e1d",
-  "#771919"
- ],
- "mending": [
-  "#e4a920",
-  "#ff7233"
- ],
- "multiple": [
-  "#452a08",
-  "#6e1717"
- ],
- "multishot": [
-  "#4a2d0a",
-  "#741818"
- ],
- "obscure_api/distance": [
-  "#1f4733",
-  "#3b7578"
- ],
- "obscure_api/fast_spin": [
-  "#223e4c",
-  "#98765c"
- ],
- "obscure_api/mirror": [
-  "#402048",
-  "#7f5ac4"
- ],
- "piercing": [
-  "#482c09",
-  "#ffff32"
- ],
- "power": [
-  "#462c08",
-  "#ffff2d"
- ],
- "projectile_protection": [
-  "#454545",
-  "#97712b"
- ],
- "protection": [
-  "#444444",
-  "#8a8a8a"
- ],
- "punch": [
-  "#4a2d0a",
-  "#ff2b40"
- ],
- "quick_charge": [
-  "#48270c",
-  "#771919"
- ],
- "respiration": [
-  "#56568a",
-  "#24c7ff"
- ],
- "riptide": [
-  "#549b9f",
-  "#7584b9"
- ],
- "sharpness": [
-  "#5a3841",
-  "#34ffe0"
- ],
- "silk_touch": [
-  "#9f9f9f",
-  "#007f00"
- ],
- "smite": [
-  "#683728",
-  "#ba9965"
- ],
- "soul_speed": [
-  "#442e24",
-  "#8a6656"
- ],
- "supplementaries/stasis": [
-  "#331f47",
-  "#6e4e8e"
- ],
- "sweeping": [
-  "#5a3742",
-  "#a87585"
- ],
- "swift_sneak": [
-  "#223444",
-  "#9328ff"
- ],
- "things/retribution": [
-  "#482023",
-  "#c55a03"
- ],
- "thorns": [
-  "#424242",
-  "#878787"
- ],
- "unbreaking": [
-  "#3e3e3e",
-  "#828282"
- ],
- "vanishing_curse": [
-  "#636363",
-  "#b6b6b6"
- ]
+  "protection": [
+    "#56688c",
+    "#ffe070"
+  ],
+  "fire_protection": [
+    "#8a4a2a",
+    "#ff9a3a"
+  ],
+  "blast_protection": [
+    "#4e4844",
+    "#f08a30"
+  ],
+  "projectile_protection": [
+    "#7a5a3a",
+    "#d84040"
+  ],
+  "thorns": [
+    "#3e5a30",
+    "#d84a4a"
+  ],
+  "sharpness": [
+    "#586a8c",
+    "#d8dee6"
+  ],
+  "smite": [
+    "#cbbd9e",
+    "#f0a830"
+  ],
+  "bane_of_arthropods": [
+    "#3e4c36",
+    "#ff3a3a"
+  ],
+  "knockback": [
+    "#8a3a3a",
+    "#ffffff"
+  ],
+  "fire_aspect": [
+    "#7a2a1c",
+    "#ff8a2a"
+  ],
+  "looting": [
+    "#8a1a2a",
+    "#f2c230"
+  ],
+  "sweeping": [
+    "#686c78",
+    "#8ae4fa"
+  ],
+  "lunge": [
+    "#7a5636",
+    "#e8cc98"
+  ],
+  "power": [
+    "#c4844a",
+    "#fffaf0"
+  ],
+  "punch": [
+    "#b8ad92",
+    "#e84848"
+  ],
+  "flame": [
+    "#d0b27a",
+    "#f08a34"
+  ],
+  "infinity": [
+    "#7a4e30",
+    "#ffe070"
+  ],
+  "multishot": [
+    "#4e3a2c",
+    "#f0e2c4"
+  ],
+  "quick_charge": [
+    "#a8743c",
+    "#ffe070"
+  ],
+  "piercing": [
+    "#8a3e2e",
+    "#f0e2c4"
+  ],
+  "efficiency": [
+    "#7e7e80",
+    "#a8fff6"
+  ],
+  "fortune": [
+    "#3e7a3a",
+    "#ffd860"
+  ],
+  "silk_touch": [
+    "#8ec094",
+    "#d85a6a"
+  ],
+  "unbreaking": [
+    "#6a5a4a",
+    "#e4eaf0"
+  ],
+  "loyalty": [
+    "#235460",
+    "#8af4ec"
+  ],
+  "riptide": [
+    "#2a9690",
+    "#f2d38a"
+  ],
+  "channeling": [
+    "#2a3a5e",
+    "#f8c840"
+  ],
+  "impaling": [
+    "#2f8062",
+    "#ecd08c"
+  ],
+  "respiration": [
+    "#5a9ac8",
+    "#f0c870"
+  ],
+  "aqua_affinity": [
+    "#2e6aa8",
+    "#c08040"
+  ],
+  "depth_strider": [
+    "#2e6a5a",
+    "#f0c488"
+  ],
+  "luck_of_the_sea": [
+    "#b8aa94",
+    "#f2c230"
+  ],
+  "lure": [
+    "#8a7a62",
+    "#e83a3a"
+  ],
+  "feather_falling": [
+    "#d8dce4",
+    "#2e5c9a"
+  ],
+  "frost_walker": [
+    "#4f8ad6",
+    "#dff2ff"
+  ],
+  "soul_speed": [
+    "#5e4a3a",
+    "#3ac8e0"
+  ],
+  "swift_sneak": [
+    "#1a2e3a",
+    "#7af0e8"
+  ],
+  "binding_curse": [
+    "#5a3a6c",
+    "#a4a4ae"
+  ],
+  "vanishing_curse": [
+    "#565668",
+    "#a070e8"
+  ],
+  "mending": [
+    "#c8952e",
+    "#4cc23a"
+  ],
+  "things/retribution": [
+    "#9a7044",
+    "#ffd860"
+  ],
+  "farmersdelight/backstabbing": [
+    "#34466a",
+    "#a8622e"
+  ],
+  "betterarcheology/penetrating_strike": [
+    "#7a6a48",
+    "#e8b070"
+  ],
+  "clutter/greed": [
+    "#2e6a3a",
+    "#ffd84a"
+  ],
+  "clutter/necrosis": [
+    "#4e6a3e",
+    "#3aa8c0"
+  ],
+  "supplementaries/stasis": [
+    "#b88a58",
+    "#7ab8d8"
+  ],
+  "create/potato_recovery": [
+    "#a88a5a",
+    "#ffd040"
+  ],
+  "betterarcheology/tunneling": [
+    "#7a6450",
+    "#ffb070"
+  ],
+  "create/capacity": [
+    "#b8683a",
+    "#d83a2a"
+  ],
+  "betterarcheology/soaring_winds": [
+    "#4a4a6a",
+    "#bff4ff"
+  ],
+  "deeperdarker/catalysis": [
+    "#1a2e3a",
+    "#5af4ec"
+  ],
+  "deeperdarker/sculk_smite": [
+    "#3a3a44",
+    "#7afff4"
+  ],
+  "alexscaves/arrow_inducting": [
+    "#7e8ca4",
+    "#ff8a7a"
+  ],
+  "alexscaves/crystallization": [
+    "#7e8ca4",
+    "#3a78e8"
+  ],
+  "alexscaves/ferrous_haste": [
+    "#7e8ca4",
+    "#ffd860"
+  ],
+  "alexscaves/field_extension": [
+    "#7e8ca4",
+    "#3a78e8"
+  ],
+  "alexscaves/heavy_slam": [
+    "#7e8ca4",
+    "#ff8a7a"
+  ],
+  "alexscaves/bonking": [
+    "#4e7a3a",
+    "#a8743e"
+  ],
+  "alexscaves/chomping_spirit": [
+    "#4e7a3a",
+    "#ffd040"
+  ],
+  "alexscaves/dazing_sweep": [
+    "#4e7a3a",
+    "#ffd030"
+  ],
+  "alexscaves/herd_phalanx": [
+    "#4e7a3a",
+    "#e8a050"
+  ],
+  "alexscaves/plummeting_flight": [
+    "#4e7a3a",
+    "#d84a2a"
+  ],
+  "alexscaves/swiftwood": [
+    "#4e7a3a",
+    "#a8743e"
+  ],
+  "alexscaves/energy_efficiency": [
+    "#4a6a5e",
+    "#7aff3a"
+  ],
+  "alexscaves/gamma_ray": [
+    "#4a6a5e",
+    "#3aa8ff"
+  ],
+  "alexscaves/solar": [
+    "#4a6a5e",
+    "#ffd030"
+  ],
+  "alexscaves/x_ray": [
+    "#4a6a5e",
+    "#9aff3a"
+  ],
+  "alexscaves/bouncing_bolt": [
+    "#1e2e5a",
+    "#7ae0ff"
+  ],
+  "alexscaves/charting_call": [
+    "#1e2e5a",
+    "#e87a7a"
+  ],
+  "alexscaves/enveloping_bubble": [
+    "#1e2e5a",
+    "#7ae0ff"
+  ],
+  "alexscaves/flinging": [
+    "#1e2e5a",
+    "#7ae0ff"
+  ],
+  "alexscaves/lasting_morale": [
+    "#1e2e5a",
+    "#ffd860"
+  ],
+  "alexscaves/sea_swing": [
+    "#1e2e5a",
+    "#7ae0ff"
+  ],
+  "alexscaves/seapairing": [
+    "#1e2e5a",
+    "#3ad8ff"
+  ],
+  "alexscaves/second_wave": [
+    "#1e2e5a",
+    "#7ae0ff"
+  ],
+  "alexscaves/soak_seeking": [
+    "#1e2e5a",
+    "#ff6a5a"
+  ],
+  "alexscaves/taxing_bellow": [
+    "#1e2e5a",
+    "#ffd040"
+  ],
+  "alexscaves/triple_splash": [
+    "#1e2e5a",
+    "#3ad8ff"
+  ],
+  "alexscaves/tsunami": [
+    "#1e2e5a",
+    "#7ae0ff"
+  ],
+  "alexscaves/astral_transferring": [
+    "#564c68",
+    "#a8e8ff"
+  ],
+  "alexscaves/dark_nock": [
+    "#564c68",
+    "#c83a4a"
+  ],
+  "alexscaves/detonating_death": [
+    "#564c68",
+    "#ff8a2a"
+  ],
+  "alexscaves/double_stab": [
+    "#564c68",
+    "#f4faff"
+  ],
+  "alexscaves/impending_stab": [
+    "#564c68",
+    "#ffd860"
+  ],
+  "alexscaves/precise_volley": [
+    "#564c68",
+    "#e83a4a"
+  ],
+  "alexscaves/rapid_possession": [
+    "#564c68",
+    "#8affd8"
+  ],
+  "alexscaves/relentless_darkness": [
+    "#564c68",
+    "#c83a4a"
+  ],
+  "alexscaves/sated_blade": [
+    "#564c68",
+    "#e88a5a"
+  ],
+  "alexscaves/shaded_respite": [
+    "#564c68",
+    "#fff4c0"
+  ],
+  "alexscaves/sightless": [
+    "#564c68",
+    "#f4f0f8"
+  ],
+  "alexscaves/twilight_perfection": [
+    "#564c68",
+    "#ff9a3a"
+  ],
+  "alexscaves/bouncy_ball": [
+    "#5a2438",
+    "#4ad0f0"
+  ],
+  "alexscaves/explosive_flavor": [
+    "#5a2438",
+    "#ff8a2a"
+  ],
+  "alexscaves/far_flung": [
+    "#5a2438",
+    "#4ad0f0"
+  ],
+  "alexscaves/humungous_hex": [
+    "#5a2438",
+    "#ffe060"
+  ],
+  "alexscaves/multiple_mint": [
+    "#5a2438",
+    "#e02838"
+  ],
+  "alexscaves/peppermint_punting": [
+    "#5a2438",
+    "#e02838"
+  ],
+  "alexscaves/seekcandy": [
+    "#5a2438",
+    "#e02838"
+  ],
+  "alexscaves/sharp_cane": [
+    "#5a2438",
+    "#ff3a4a"
+  ],
+  "alexscaves/spell_lasting": [
+    "#5a2438",
+    "#ffd860"
+  ],
+  "alexscaves/straight_hook": [
+    "#5a2438",
+    "#ff3a4a"
+  ],
+  "alexscaves/targeted_ricochet": [
+    "#5a2438",
+    "#ffe060"
+  ],
+  "alexscaves/triple_split": [
+    "#5a2438",
+    "#ffe060"
+  ],
+  "knowledge_book": [
+    "#3d7a3d",
+    "#ffd860"
+  ],
+  "writable_book": [
+    "#75321e",
+    "#f4f0e8"
+  ],
+  "written_book": [
+    "#75321e",
+    "#e8dcc0"
+  ],
+  "aether/book_of_lore": [
+    "#486575",
+    "#ffd860"
+  ],
+  "alexscaves/cave_book": [
+    "#81301c",
+    "#ffd860"
+  ],
+  "alexscaves/cave_codex": [
+    "#d7bd7d",
+    "#c83a2a"
+  ],
+  "aquamirae/logbook": [
+    "#5d3a24",
+    "#3a8ab0"
+  ],
+  "camerapture/album": [
+    "#41291e",
+    "#d8a882"
+  ],
+  "clutter/clutter_recipe_book": [
+    "#545921",
+    "#e8dcc0"
+  ],
+  "hexalia/verdant_grimoire": [
+    "#4f403d",
+    "#9a5ad8"
+  ],
+  "lavender/dynamic_book": [
+    "#6a4a98",
+    "#d0a8f8"
+  ],
+  "patchouli/guide_book": [
+    "#4a4230",
+    "#ffd860"
+  ],
+  "things/displacement_tome": [
+    "#1b3166",
+    "#8ae8ff"
+  ],
+  "things/things_almanac": [
+    "#234d8e",
+    "#c83a3a"
+  ],
+  "stellarity/cursed_tome": [
+    "#654b17",
+    "#c83a2a"
+  ],
+  "stellarity/conveyance": [
+    "#1e4835",
+    "#a8f08a"
+  ],
+  "stellarity/updraft": [
+    "#565b72",
+    "#d8dce8"
+  ],
+  "stellarity/light": [
+    "#ddd4c6",
+    "#e8801a"
+  ],
+  "stellarity/natures_wrath": [
+    "#3a6a9a",
+    "#a8e070"
+  ]
 }

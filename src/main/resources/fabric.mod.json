@@ -3,7 +3,7 @@
   "id": "cmh_book_piles",
   "version": "${version}",
   "name": "CMH Enchanted Book Piles",
-  "description": "Enchanted books placed with Supplementaries or stored in chiseled bookshelves show their enchantment, in the style of Even Better Enchants. Bookshelf contents reach the client through Easy Magic.",
+  "description": "Enchanted books placed with Supplementaries or stored in chiseled bookshelves show their enchantment, each with its own drawn book; guide books from several mods pile too. Bookshelf contents reach the client through Easy Magic.",
   "authors": [
     "Peyrlac"
   ],

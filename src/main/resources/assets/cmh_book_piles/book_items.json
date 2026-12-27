@@ -1,0 +1,21 @@
+{
+  "minecraft:knowledge_book": "knowledge_book",
+  "minecraft:writable_book": "writable_book",
+  "minecraft:written_book": "written_book",
+  "minecraft:written_book#90000": "stellarity/cursed_tome",
+  "minecraft:knowledge_book#90001": "stellarity/conveyance",
+  "minecraft:knowledge_book#90002": "stellarity/updraft",
+  "minecraft:knowledge_book#90003": "stellarity/light",
+  "minecraft:knowledge_book#90004": "stellarity/natures_wrath",
+  "aether:book_of_lore": "aether/book_of_lore",
+  "alexscaves:cave_book": "alexscaves/cave_book",
+  "alexscaves:cave_codex": "alexscaves/cave_codex",
+  "aquamirae:logbook": "aquamirae/logbook",
+  "camerapture:album": "camerapture/album",
+  "clutter:clutter_recipe_book": "clutter/clutter_recipe_book",
+  "hexalia:verdant_grimoire": "hexalia/verdant_grimoire",
+  "lavender:dynamic_book": "lavender/dynamic_book",
+  "patchouli:guide_book": "patchouli/guide_book",
+  "things:displacement_tome": "things/displacement_tome",
+  "things:things_almanac": "things/things_almanac"
+}
