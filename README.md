@@ -13,6 +13,8 @@ A small client-side Fabric mod for Minecraft 1.20.1. Enchanted books placed with
 - **Enchantments**: 103 books, for the vanilla enchantments (and Lunge) and those of Alex's Caves, Better Archeology, Clutter, Create, Deeper and Darker, Farmer's Delight, Supplementaries and Things. Unlisted enchantments fall back to the original appearance.
 - **Other books**: piles for the writable, written and knowledge books, the five Stellarity tomes, and the guide books of Aether, Alex's Caves, Aquamirae, Camerapture, Clutter, Hexalia, Lavender, Patchouli and Things. Supplementaries and the chiseled bookshelf only take a book in `#supplementaries:placeable_books` and `#minecraft:bookshelf_books`; Create Me a Home adds these books to both tags.
 
+To add a book from another mod, see [Adding a book](docs/adding-a-book.md).
+
 The style is inspired by [Even Better Enchants](https://modrinth.com/resourcepack/even-better-enchants) by Mythitorium and [Better Enchant Books](https://www.planetminecraft.com/texture-pack/yomny-pack-better-enchanted-book/) by Yomna; no texture or symbol from them is used, and neither pack is required.
 
 ## Building
