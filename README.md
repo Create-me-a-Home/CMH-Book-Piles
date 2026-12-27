@@ -27,7 +27,7 @@ The jar is written to `build/libs/`.
 
 ## Textures
 
-The pile textures and `book_colors.json` are drawn by Python scripts, pixel by pixel from code, on the UV layout of Supplementaries' enchanted book model (nothing is copied from Supplementaries). The scripts are kept with Create Me a Home's internal files; [docs/book-souls-fusion.md](docs/book-souls-fusion.md) describes each book. The chiseled bookshelf overlays are unchanged since 1.0.0 and were painted by `gen_textures.py`, in this repository's history.
+The pile textures and `book_colors.json` are drawn by Python scripts, pixel by pixel from code, on the UV layout of Supplementaries' enchanted book model (nothing is copied from Supplementaries). The scripts are kept with Create Me a Home's internal files. The chiseled bookshelf overlays are unchanged since 1.0.0 and were painted by `gen_textures.py`, in this repository's history.
 
 ## AI notice
 
