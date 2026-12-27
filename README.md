@@ -1,4 +1,4 @@
-# CMH Enchanted Book Piles
+# ![CMH Enchanted Book Piles](docs/images/title.png)
 
 A small client-side Fabric mod for Minecraft 1.20.1. Enchanted books placed with Supplementaries, or stored in a chiseled bookshelf, show their enchantment: each one has its own drawn book, and the chiseled bookshelf shows its colours. Guide books and other books from the supported mods get their own pile too.
 
