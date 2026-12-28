@@ -19,10 +19,10 @@ The style is inspired by [Even Better Enchants](https://modrinth.com/resourcepac
 
 ## Works well with
 
-- [Easy Magic](https://modrinth.com/mod/easy-magic): for chiseled bookshelves on servers: it sends their contents to the client, so their colours show.
-- [Bibliophilia | Enchanted Books](https://modrinth.com/resourcepack/bibliophilia): for the item icons of [Alex's Caves Continued](https://modrinth.com/mod/alexs-caves-continued), [Create Fabric](https://modrinth.com/mod/create-fabric), [Deeper and Darker](https://modrinth.com/mod/deeperdarker), [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated) and [102 more](docs/compatibility.md#bibliophilia). It needs a CIT mod.
-- [Even Better Enchants](https://modrinth.com/resourcepack/even-better-enchants): for the item icons of Minecraft's enchanted books, in the style these piles follow. It needs a CIT mod.
-- [Even Better Enchanted Books – Hold My Enchanted Book Items](https://modrinth.com/resourcepack/even-better-enchanted-books): for the item icons of Minecraft's enchanted books, by the author of Better Enchant Books, which inspired these piles. It needs a CIT mod.
+- **Easy Magic** ([Modrinth](https://modrinth.com/mod/easy-magic), [GitHub](https://github.com/Fuzss/easymagic)): for chiseled bookshelves on servers: it sends their contents to the client, so their colours show.
+- **Bibliophilia | Enchanted Books** ([Modrinth](https://modrinth.com/resourcepack/bibliophilia)): for the item icons of [Alex's Caves Continued](https://modrinth.com/mod/alexs-caves-continued), [Create Fabric](https://modrinth.com/mod/create-fabric), [Deeper and Darker](https://modrinth.com/mod/deeperdarker), [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated) and [102 more](docs/compatibility.md#bibliophilia). It needs a CIT mod.
+- **Even Better Enchants** ([Modrinth](https://modrinth.com/resourcepack/even-better-enchants)): for the item icons of Minecraft's enchanted books, in the style these piles follow. It needs a CIT mod.
+- **Even Better Enchanted Books – Hold My Enchanted Book Items** ([Modrinth](https://modrinth.com/resourcepack/even-better-enchanted-books)): for the item icons of Minecraft's enchanted books, by the author of Better Enchant Books, which inspired these piles. It needs a CIT mod.
 
 ## Building
 

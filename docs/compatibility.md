@@ -4,7 +4,7 @@ The mods covered by each project named in the README's "Works well with" section
 
 ## Bibliophilia
 
-[Bibliophilia | Enchanted Books](https://modrinth.com/resourcepack/bibliophilia). Enchanted book item icons. It needs a CIT mod.
+**Bibliophilia | Enchanted Books** ([Modrinth](https://modrinth.com/resourcepack/bibliophilia)). Enchanted book item icons. It needs a CIT mod.
 
 - Aether: Gravitation
 - Ad Astra: Giselle Addon
