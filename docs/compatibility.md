@@ -1,0 +1,114 @@
+# Works well with: full lists
+
+The mods covered by each project named in the README's "Works well with" section, as its Modrinth page listed them on 2026-12-28. That page is the reference: check it for the current list.
+
+## Bibliophilia
+
+[Bibliophilia | Enchanted Books](https://modrinth.com/resourcepack/bibliophilia). Enchanted book item icons. It needs a CIT mod.
+
+- Aether: Gravitation
+- Ad Astra: Giselle Addon
+- Additional Additions
+- Aileron
+- Alex's Caves
+- Alex's Caves: Stuff & Torpedoes
+- Alex's Mobs
+- Alex's Mobs Interaction
+- Allurement
+- Amethyst Imbuement
+- Apotheosis and Apothic Enchanting
+- Archery Expansion
+- Ars Elemental
+- Ars Nouveau
+- Backpacked
+- Better Default Biomes
+- Better End
+- Better Nether
+- Bewitchment
+- Biome Makeover
+- BlockSwapper
+- Call of Yucután
+- Caverns & Chasms
+- CoFH Core
+- Combat Enchantments
+- Combat Roll
+- Consecration
+- Create
+- Create: Estrogen
+- Create: Garnished
+- Create Stuff & Additions
+- Critical Strike
+- Dash
+- Deeper and Darker
+- Domestication Innovation
+- Draconic Evolution
+- Dungeons and Taverns
+- Effishiency
+- Eleron
+- Enchancement
+- Enchantery
+- Enderscape
+- Endless Biomes
+- Enigmatic Legacy
+- Enlightend
+- Ensorcellation
+- Expanded Combat
+- Farmer's Delight
+- FlashFyre's Enchantments
+- Forbidden and Arcanus
+- Frostiful
+- Galosphere
+- Go Fish
+- Guarding
+- Hybrid Aquatic
+- Incantationem
+- Inventorio
+- I Wanna Skate
+- Jaden's Nether Expansion
+- Jellyfishing
+- Just Enough Guns
+- Leap
+- Let's Forge Bronze And Iron
+- Majrusz's Enchantments
+- Malum
+- Marium's Soulslike Weaponry
+- Marvelous Menagerie: Paradoxical
+- Mo' Enchantments
+- My Nether's Delight
+- NeoEnchat+
+- Origins
+- Passable Foliage
+- Piglin Proliferation
+- Random Crits
+- Scorched Guns 2
+- Scorchful
+- Simple Spears
+- Sortilege
+- Soul Bound Enchantment
+- Soul Fire'd
+- Spartan Weaponry
+- Species
+- Spoorn Dual Wield
+- Step
+- Supplementaries
+- Tactical Shield Overhaul
+- The Bumblezone
+- The Twilight Forest
+- The Undergarden
+- Unusual End
+- Unusual Fish Mod
+- Useful Spyglass
+- Vein Mining
+- Wan's Ancient Beasts
+- Wizards (RPG Series)
+- Zenith
+- Brooms
+- Charm/Charm Reforged
+- Copper Overhaul
+- Dragon Enchants
+- MrCrayfish's Gun Mod
+- Shulker Enchantments
+- Unique Enchantments
+- Unique Enchantments Apex
+- Unique Enchantments Battle
+- Unique Enchantments Util
