@@ -1,0 +1,95 @@
+{
+  "gallery": [
+    {
+      "title": "All books",
+      "description": "All 122 books at a glance: 103 enchantments and 19 other books, each with its item icons, a pile of three and a chiseled bookshelf filled with it.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/00-every-book.png",
+      "featured": true
+    },
+    {
+      "title": "Defense",
+      "description": "Protection, Fire Protection, Blast Protection, Projectile Protection and Thorns, with Retribution from Things.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/01-defense.gif"
+    },
+    {
+      "title": "Weapons",
+      "description": "Sharpness, Smite, Bane of Arthropods, Knockback, Fire Aspect, Looting, Sweeping Edge and Lunge, with Backstabbing from Farmer's Delight, Penetrating Strike from Better Archeology, and Greed and Necrosis from Clutter.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/02-weapons.gif"
+    },
+    {
+      "title": "Bows and crossbows",
+      "description": "Power, Punch, Flame, Infinity, Multishot, Quick Charge and Piercing, with Stasis from Supplementaries and Potato Recovery from Create.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/03-bows-and-crossbows.gif"
+    },
+    {
+      "title": "Tools",
+      "description": "Efficiency, Fortune, Silk Touch and Unbreaking, with Tunneling from Better Archeology.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/04-tools.gif"
+    },
+    {
+      "title": "Sea",
+      "description": "Loyalty, Riptide, Channeling, Impaling, Respiration, Aqua Affinity, Depth Strider, Luck of the Sea and Lure, with Capacity from Create.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/05-sea.gif"
+    },
+    {
+      "title": "Travel",
+      "description": "Feather Falling, Frost Walker and Soul Speed, with Soaring Winds from Better Archeology.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/06-travel.gif"
+    },
+    {
+      "title": "Sculk",
+      "description": "Swift Sneak, with Catalysis and Sculk Smite from Deeper and Darker.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/07-sculk.gif"
+    },
+    {
+      "title": "Curses",
+      "description": "Curse of Binding and Curse of Vanishing.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/08-curses.gif"
+    },
+    {
+      "title": "Wonders",
+      "description": "Mending.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/09-wonders.gif"
+    },
+    {
+      "title": "Alex's Caves: Magnetic Caves",
+      "description": "Arrow Inducting, Crystallization, Ferrous Haste, Field Extension and Heavy Slam.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/10-alex-s-caves-magnetic-caves.gif"
+    },
+    {
+      "title": "Alex's Caves: Primordial Caves",
+      "description": "Bonking, Chomping Spirit, Dazing Sweep, Herd Phalanx, Plummeting Flight and Swiftwood.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/11-alex-s-caves-primordial-caves.gif"
+    },
+    {
+      "title": "Alex's Caves: Toxic Caves",
+      "description": "Energy Efficiency, Gamma Ray, Solar and X-Ray.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/12-alex-s-caves-toxic-caves.gif"
+    },
+    {
+      "title": "Alex's Caves: Abyssal Chasm",
+      "description": "Bouncing Bolt, Charting Call, Enveloping Bubble, Flinging, Lasting Morale, Sea Swing, Seapairing, Second Wave, Soak Seeking, Taxing Bellow, Triple Splash and Tsunami.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/13-alex-s-caves-abyssal-chasm.gif"
+    },
+    {
+      "title": "Alex's Caves: Forlorn Hollows",
+      "description": "Astral Transferring, Dark Nock, Detonating Death, Double Stab, Impending Stab, Precise Volley, Rapid Possession, Relentless Darkness, Sated Blade, Shaded Respite, Sightless and Twilight Perfection.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/14-alex-s-caves-forlorn-hollows.gif"
+    },
+    {
+      "title": "Alex's Caves: Candy Cavity",
+      "description": "Bouncy Ball, Explosive Flavor, Far Flung, Humungous Hex, Multiple Mint, Peppermint Punting, Seekcandy, Sharp Cane, Spell Lasting, Straight Hook, Targeted Ricochet and Triple Split.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/15-alex-s-caves-candy-cavity.gif"
+    },
+    {
+      "title": "Other books",
+      "description": "The knowledge book, the book and quill, the written book, and the guide books of The Aether, Alex's Caves, Aquamirae, Camerapture, Clutter, Hexalia, Lavender, Patchouli and Things. They keep their own item icon.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/other-books.png"
+    },
+    {
+      "title": "Stellarity Tomes",
+      "description": "The five Stellarity tomes: Cursed Tome, Tome of Conveyance, Tome of Updraft, Tome of Light and Tome of Nature's Wrath. They keep their own item icon.",
+      "url": "https://raw.githubusercontent.com/Create-me-a-Home/CMH-Book-Piles/main/docs/images/1.1.0/17-stellarity-tomes.png"
+    }
+  ]
+}

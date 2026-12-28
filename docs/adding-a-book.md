@@ -4,7 +4,7 @@ This guide gives a book from another mod its own look in Supplementaries book pi
 
 The examples use a made-up mod, `examplemod`, with an enchantment `examplemod:frostbite` and a guide book `examplemod:field_guide`.
 
-![Guide books from other mods, each shown as a pile of three and in a chiseled bookshelf](images/other-books.png)
+![Guide books from other mods, each shown as a pile of three and in a chiseled bookshelf](images/1.1.0/other-books.png)
 
 ## How the mod finds a book's look
 
